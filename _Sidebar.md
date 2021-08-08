@@ -5,3 +5,8 @@
     - [회원가입](https://github.com/saem4stup/seom_server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
     - [로그인](https://github.com/saem4stup/seom_server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
     - [아이디 중복확인](https://github.com/saem4stup/seom_server/wiki/%EC%95%84%EC%9D%B4%EB%94%94-%EC%A4%91%EB%B3%B5%ED%99%95%EC%9D%B8)
+
+
+- 메인(main)
+
+    - [메인화면 정보 불러오기](https://github.com/saem4stup/seom_server/wiki/%EB%A9%94%EC%9D%B8%ED%99%94%EB%A9%B4-%EC%A0%95%EB%B3%B4-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
