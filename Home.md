@@ -12,4 +12,4 @@ BASE URL
 
 # 메인(main)
 ### [메인화면 정보 불러오기](https://github.com/saem4stup/seom_server/wiki/%EB%A9%94%EC%9D%B8%ED%99%94%EB%A9%B4-%EC%A0%95%EB%B3%B4-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
-### [섬 삭제하기]
+### [섬 삭제하기](https://github.com/saem4stup/seom_server/wiki/%EC%84%AC-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)
