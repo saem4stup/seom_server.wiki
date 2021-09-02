@@ -18,4 +18,4 @@
 
     - [기억목록 불러오기](https://github.com/saem4stup/seom_server/wiki/%EA%B8%B0%EC%96%B5%EB%AA%A9%EB%A1%9D-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
     - [새로운 기억 만들기](https://github.com/saem4stup/seom_server/wiki/%EC%83%88%EB%A1%9C%EC%9A%B4-%EA%B8%B0%EC%96%B5-%EB%A7%8C%EB%93%A4%EA%B8%B0)
-    - [컨텐츠(기억) 상세보기](https://github.com/saem4stup/seom_server/wiki/%EC%BB%A8%ED%85%90%EC%B8%A0-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
+    - [컨텐츠(기억) 상세보기](https://github.com/saem4stup/seom_server/wiki/%EC%BB%A8%ED%85%90%EC%B8%A0(%EA%B8%B0%EC%96%B5)-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
