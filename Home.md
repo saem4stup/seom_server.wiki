@@ -20,3 +20,4 @@ BASE URL
 
 # 기억(memory)
 ### [기억목록 불러오기](https://github.com/saem4stup/seom_server/wiki/%EA%B8%B0%EC%96%B5%EB%AA%A9%EB%A1%9D-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
+### [새로운 기억 만들기]()
