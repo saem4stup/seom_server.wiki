@@ -15,7 +15,7 @@ BASE URL
 ### [섬 삭제하기](https://github.com/saem4stup/seom_server/wiki/%EC%84%AC-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)
 ### [새로운 섬 등록하기](https://github.com/saem4stup/seom_server/wiki/%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%84%AC-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0)
 ### [섬 검색하기](https://github.com/saem4stup/seom_server/wiki/%EC%84%AC-%EA%B2%80%EC%83%89%ED%95%98%EA%B8%B0)
-### [섬 북마크하기](https://github.com/saem4stup/seom_server/wiki/%EC%84%AC-%EB%B6%81%EB%A7%88%ED%81%AC---%EB%B6%81%EB%A7%88%ED%81%AC-%EC%B7%A8%EC%86%8C)
+### [섬(보금자리) 북마크하기](https://github.com/saem4stup/seom_server/wiki/%EC%84%AC-%EB%B6%81%EB%A7%88%ED%81%AC---%EB%B6%81%EB%A7%88%ED%81%AC-%EC%B7%A8%EC%86%8C)
 
 <br>
 
